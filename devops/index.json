@@ -92,6 +92,15 @@
             "url": "https://www.youtube.com/watch?v=6YZvp2GwT0A",
             "type": "video",
             "level": "intermediate"
+        },
+        {
+            "title": "How to set up SSH key login on a Linux server",
+            "url": "https://bigdomainhost.in/guide-ssh-keys.html",
+            "type": "article",
+            "level": "beginner",
+            "reviews": [
+                "Step-by-step beginner guide: generating an Ed25519 key pair, installing it on a server, turning off password login, and fixing the common permission errors. Disclosure: I work at Bigdomainhost, which published it."
+            ]
         }
     ]
 }
