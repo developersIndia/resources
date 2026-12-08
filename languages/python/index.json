@@ -110,6 +110,12 @@
             "url": "https://youtu.be/0sOvCWFmrtA",
             "type": "video",
             "level": "beginner"
+        },
+        {
+            "title": "Converzent Academy Python Practice - 24 beginner exercises that run in the browser",
+            "url": "https://converzent.com/academy/python/practice/",
+            "type": "website",
+            "level": "beginner"
         }
     ]
 }
